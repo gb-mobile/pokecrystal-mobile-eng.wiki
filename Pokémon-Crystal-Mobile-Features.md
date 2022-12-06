@@ -47,7 +47,7 @@ Pokémon names are selectable, however you can only pick names of the Pokémon y
 
 ## MOBILE PROFILE:
 
-![image](https://user-images.githubusercontent.com/110418063/205808927-7e03a5f9-e00d-4cdb-b377-41ae2feb3b1d.png)
+![image](https://user-images.githubusercontent.com/110418063/205813027-a02751b1-5643-4a49-a408-82843572e851.png)
 ![image](https://user-images.githubusercontent.com/110418063/205809266-e223dd7b-7acd-4958-a7f8-8be9a4a43813.png)
 
 Here you can set your Age, Address and your zip code.
