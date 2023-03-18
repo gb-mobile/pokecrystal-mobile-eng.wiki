@@ -1,3 +1,13 @@
+## NPC Dialogue (mobile Flag)
+
+Several NPCs as well as signs have different dialogue after a Mobile Adapter has been connected to the game for first time.
+
+Before:
+![image](https://user-images.githubusercontent.com/110418063/226137176-83ddef78-c3d8-4a82-930f-3d534b441f86.png)
+
+After:
+![image](https://user-images.githubusercontent.com/110418063/226137214-a5a0645a-ab49-434b-a0b9-b017fbd08b3f.png)
+
 ## MOBILE menu 
 
 Selectable from the CONTINUE screen:
@@ -117,14 +127,17 @@ Located at the PokeCom Center in Goldenrod City.
 ## News Machine (Mobile Center)
 
 ![image](https://user-images.githubusercontent.com/110418063/205810943-58ef7976-134b-423b-a093-3ca5e51557dd.png)
+![image](https://user-images.githubusercontent.com/110418063/226137346-c1664f2a-38d8-4747-912f-0db875845d3a.png)
 
 Downloadable news content which updated monthly.
 Would often contain quizzes and minigames with prizes (Most notable are the GS Ball, the Blue Sky Mail and the Eon Mail, which are exclusive to this service).
-Through the news it was possible to see the current high scores of all players using the service for the following in-game achievements:
+Through the news it was possible to see the current high scores of all players using the service for the in-game achievements, such as:
 
 - Battle Tower wins (Route 40)
-- Magikarp Catch Size (Fisher at the Lake of Rage)
+- Largest Magikarp Catch Size (Fishing Guru at the Lake of Rage)
 - Bug-Catching Contest Score (National Park)
+
+and many more.
 
 You could win prizes for falling in the National and overall Top 10.
 (Potentially lower ranks too, but I'm unsure)
@@ -174,3 +187,6 @@ It is possible to 'skip' a Battle room, but the results would not be recorded, a
 
 It is possible to view the current Battle Tower records by selecting the 'HONOR ROLL' option at the clerk, or by talking to the PC next to her.
 The Honor Roll lists current high scores for Battle Rooms and their respective levels.
+
+
+
