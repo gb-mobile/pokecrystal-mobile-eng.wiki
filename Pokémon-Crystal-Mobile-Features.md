@@ -1,4 +1,4 @@
-## NPC Dialogue (mobile Flag)
+## NPC Dialogue (Mobile Flag)
 
 Several NPCs as well as signs have different dialogue after a Mobile Adapter has been connected to the game for first time.
 
