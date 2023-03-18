@@ -2,10 +2,12 @@
 
 Several NPCs as well as signs have different dialogue after a Mobile Adapter has been connected to the game for first time.
 
-Before:
+**Before:**
+
 ![image](https://user-images.githubusercontent.com/110418063/226137176-83ddef78-c3d8-4a82-930f-3d534b441f86.png)
 
-After:
+**After:**
+
 ![image](https://user-images.githubusercontent.com/110418063/226137214-a5a0645a-ab49-434b-a0b9-b017fbd08b3f.png)
 
 ## MOBILE menu 
