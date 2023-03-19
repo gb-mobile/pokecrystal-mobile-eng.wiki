@@ -132,7 +132,7 @@ Located at the PokeCom Center in Goldenrod City.
 ![image](https://user-images.githubusercontent.com/110418063/226137346-c1664f2a-38d8-4747-912f-0db875845d3a.png)
 
 Downloadable news content which updated monthly.
-Would often contain quizzes and minigames with prizes (Most notable are the GS Ball, the Blue Sky Mail and the Eon Mail, which are exclusive to this service).
+Would often contain quizzes and minigames with prizes (Most notable are the GS Ball and the Blue Sky Mail, which are exclusive to this service).
 Through the news it was possible to see the current high scores of all players using the service for the in-game achievements, such as:
 
 - Battle Tower wins (Route 40)
@@ -177,7 +177,7 @@ Players with the best record (decided by number of turns, damage count, and numb
 
 All but 1 of the other 6 trainers are also based on performance; however, the 1st trainer in a battle room is decided at random, regardless of performance.
 
-It is possible for your own data to be selected and to yourself as a trainer.
+It is possible for your own data to be selected and to battle yourself as a trainer.
 
 Dialogue for these trainers is taken from the 'Easy Chat' options decided by the other player.
 
