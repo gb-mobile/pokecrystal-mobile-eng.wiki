@@ -187,7 +187,7 @@ Dialogue for these trainers is taken from the 'Easy Chat' options decided by the
 
 It is possible to 'skip' a Battle room, but the results would not be recorded, and it will count as 1 of the 5 daily entries.
 
-It is possible to view the current Battle Tower records by selecting the 'HONOR ROLL' option at the clerk, or by talking to the PC next to her.
+It is possible to view the current Battle Tower records for a particular level bracket and room by selecting the 'HONOR ROLL' option at the clerk, which are then stored on the PC next to her.
 The Honor Roll lists current high scores for Battle Rooms and their respective levels.
 
 
