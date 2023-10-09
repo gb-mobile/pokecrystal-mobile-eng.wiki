@@ -121,8 +121,6 @@ Players are displayed as different trainer classes, but I am unsure as to what t
 
 Server-based trades (Similar to the GTS).
 You deposit the Pokémon you wish to trade, and what you'd like to receive in return (Your options are limited to species and gender; of which you can pick male, female or either).
-Unlike the GTS however, you're able to select Pokémon species you haven't yet seen (though their names are not displayed, and it's mentioned you're asking for something you haven't yet seen).
-This is possible due to the way the selection menu is set up -  which is a list of every Pokémon in dex order.
 You must wait an hour before checking in with the Trade Corner again to see if your trade was successful.
 Located at the PokeCom Center in Goldenrod City.
 
